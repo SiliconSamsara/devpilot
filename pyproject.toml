@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devpilot"
+version = "0.1.0"
+description = "AI agent CLI for web automation, document processing, and code generation"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [
+    {name = "SiliconSamsara"}
+]
+keywords = ["ai", "agent", "cli", "automation", "cdp", "llm"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "click>=8.0",
+    "rich>=13.0",
+    "playwright>=1.40",
+    "ollama>=0.1.0",
+    "beautifulsoup4>=4.12",
+    "python-dotenv>=1.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/SiliconSamsara/devpilot"
+"Documentation" = "https://github.com/SiliconSamsara/devpilot#readme"
+
+[project.scripts]
+devpilot = "devpilot.cli:cli"
